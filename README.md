@@ -85,7 +85,7 @@ USUBJID = catx("-", STUDYID, SITEID, SUBJID);
 ### AGE
 
 ```sas
-AGE = int((RFICDTC - BRTHDTC)/365.25);
+AGE = int((RFSTDTC - BRTHDTC)/365.25);
 ```
 
 ## Key SDTM Concepts Demonstrated
